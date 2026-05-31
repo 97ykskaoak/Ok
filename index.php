@@ -8,13 +8,13 @@ function md5_sign($data, $key) {
 }
 
 // Request parameters for ₹100
-$app_id = "...";  // ask service provider"; // Your app ID, ask service provider
-$secret_key = "..."; // Secret key provided by the gateway, ask service provider
+$app_id = "YD4769";  // ask service provider"; // Your app ID, ask service provider
+$secret_key = "EOuf2KBEVsZSXPGVKQ4E992as9BgKO"; // Secret key provided by the gateway, ask service provider
 
 // Build the data array
 $data = [
     "app_id" => $app_id,
-    "trade_type" => "...",  // ask service provider
+    "trade_type" => "INRUPI",  // ask service provider
     "order_sn" =>  "p".time(),
     "money" => 100 *100,
     "notify_url" => "http://...", // Your notify URL
